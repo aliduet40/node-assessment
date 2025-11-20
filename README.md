@@ -49,3 +49,5 @@ Handling errors properly for asynchronous operations (Callbacks, Promises, Async
 Ensuring compatibility between CommonJS and ES Modules.
 
 Understanding the event loop behavior for eventLoopDemo.js.
+
+The last question is very complex and diffcult to understand what we do

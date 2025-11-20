@@ -16,7 +16,7 @@ export class User {
     }
   }
   
-  // Default function to create a new User
+  
   export default function createUser(name, email, age) {
     return new User(name, email, age);
   }
